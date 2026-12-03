@@ -1,7 +1,7 @@
 <img width="900" height="483" alt="tmp_fCSMJa_fad029f5d9e6c224_Emerald-Tablet-Illo png" src="https://github.com/user-attachments/assets/d30c61b8-4c3d-42d4-8cbb-8083ac49d69a" />
 
 ## About Me
-I am a third-year Computer Engineering undergraduate at Selçuk University, focused on the intersection of software algorithms and physical hardware. My academic interests center on Artificial Intelligence, Machine Learning, and Robotics.<br>Currently, I am advancing my skills in data structures, microprocessors, and industrial automation through hands-on projects. My goal is to pursue a Master’s degree abroad to specialize in intelligent systems and contribute to the R&D sector as an engineer.
+Just an ordinary VLA developer in robotics.
 
 
 ##  Socials
