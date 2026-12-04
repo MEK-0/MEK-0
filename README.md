@@ -1,7 +1,7 @@
 <img width="900" height="483" alt="tmp_fCSMJa_fad029f5d9e6c224_Emerald-Tablet-Illo png" src="https://github.com/user-attachments/assets/d30c61b8-4c3d-42d4-8cbb-8083ac49d69a" />
 
 ## About Me
-Just an ordinary VLA developer in robotics.
+Just an ordinary SLAM & VLA researcher and robotics engineer.
 
 
 ##  Socials
